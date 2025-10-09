@@ -1,0 +1,37 @@
+# Create basic Project!
+using vite: npm create vite@latest 
+user react: npm create create-react-app
+
+# what is hook in react?
+
+# what is state and props in react
+state: for a component state is an object that hold some information that may change over the lifetime of the component.
+State is an object that stores data about a component and it decides how the component looks and behaves.
+-- When state changes react re-render the compoent automatically, showing the new data on screen
+state= data that can change over time in your component
+
+Props : help to pass data form parent compont to child compont!
+-pass custom data to your compoents?
+- Trigger state changes?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

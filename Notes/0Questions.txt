@@ -1,0 +1,7 @@
+@ What is React? what are the features of react?
+@ What is JSX
+@ what is the difference between element and compont?
+@ How to create a component in react? how many ways to do this?
+@ When to use class component to function component?
+@ what is hook/state/props and react
+@ What is the difference between state and props
