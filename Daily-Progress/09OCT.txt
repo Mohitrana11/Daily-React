@@ -1,0 +1,4 @@
+props code!
+Page({ username, id, age })
+<Page username={"Mohit"} id={"aff"} age={25} />
+
